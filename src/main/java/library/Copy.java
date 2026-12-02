@@ -2,12 +2,12 @@ package library;
 
 import java.util.Objects;
 
-public class copy {
+public class Copy {
     private final String inventoryNumber;
     private final Book book;
     private boolean available = true;
 
-    public copy(String inventoryNumber, Book book) {
+    public Copy(String inventoryNumber, Book book) {
         this.inventoryNumber = Objects.requireNonNull(inventoryNumber);
         this.book = Objects.requireNonNull(book);
     }
